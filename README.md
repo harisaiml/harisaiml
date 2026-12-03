@@ -1,79 +1,53 @@
-<h1 align="center">Haris</h1>
-<h3 align="center">AI Automation Engineer & Consultant</h3>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm harisaiml</h1>
 
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+## 📊 GitHub Stats & Trophies
 <p align="center">
-  I design and build AI systems that take repetitive work off a business's plate,<br/>
-  from lead capture to follow-up to ops, so teams can focus on growth.
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=harisaiml"><img src="https://www.gitskins.com/api/section/stats?username=harisaiml&theme=github-dark&mode=dark" alt="harisaiml's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=harisaiml&theme=nightowl&hide_border=true&cache_seconds=86400" alt="harisaiml's GitHub Streak"  />
 </p>
 
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=harisaiml&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
 <p align="center">
-  <img src="https://img.shields.io/badge/Focus-AI_Automation-0A66C2?style=flat-square" />
-  <img src="https://img.shields.io/badge/Clients-B2B-111827?style=flat-square" />
-  <img src="https://img.shields.io/badge/Status-Taking_on_projects-16A34A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Based_in-Pakistan-6B7280?style=flat-square" />
+  <img src="https://www.gitskins.com/api/section/stats?username=harisaiml&theme=github-dark&mode=dark" alt="harisaiml's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=harisaiml&theme=github-dark&mode=dark" alt="harisaiml's Activity Graph" />
 </p>
 
----
+## 🛠️ Languages & Tools
 
-## What I do
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
-| | |
-|---|---|
-| **Consult** | Audit a business's workflows, find where time and leads are leaking, and map what AI can realistically automate (and what it shouldn't). |
-| **Build** | Ship production automations, AI agents, and CRM pipelines, wired into the tools a team already uses. |
-| **Hand off** | Document everything, train the team, and iterate after launch so the system keeps working. |
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## Services
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-- **AI workflow automation**: multi-step pipelines in n8n connecting CRMs, forms, email, messaging, and databases
-- **AI agents**: chat and voice agents that qualify leads, answer questions, and book calls
-- **CRM and pipeline systems**: GoHighLevel and Airtable setups with automated follow-up sequences
-- **Process audits**: a clear map of what to automate first for the highest return
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-## How I work
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-```mermaid
-flowchart LR
-    A[Discovery & audit] --> B[Workflow design]
-    B --> C[Build & integrate]
-    C --> D[Test with real data]
-    D --> E[Launch & train team]
-    E --> F[Monitor & iterate]
-```
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
-## Tech stack
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20harisaiml" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-| Layer | Tools |
-|---|---|
-| **Orchestration** | n8n, GoHighLevel |
-| **AI / LLMs** | OpenAI, Claude Code |
-| **Data** | Airtable |
-| **Languages** | Python, JavaScript/TypeScript basics, AI-assisted (vibe) coding |
+<div align="center">
+  <!---->
+</div>
 
-<p>
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude_Code-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Airtable-18BFFF?style=for-the-badge&logo=airtable&logoColor=white" />
-</p>
+<p align="center"><sub>harisaiml</sub></p>
 
-## Selected work
-
-- 🔹 **[AI-Lead-Capture](https://github.com/harisaiml/AI-Lead-Capture)**: automated lead capture system
-- 🔹 **[n8nchatbot](https://github.com/harisaiml/n8nchatbot)**: AI chatbot built in n8n, shareable as a template
-- 🔹 **[outreach_tracking](https://github.com/harisaiml/outreach_tracking)**: outreach tracker built with Claude Code
-
-## Content
-
-I run **[@harisbuilds.ai](https://instagram.com/harisbuilds.ai)**, where I break down real AI builds for students and early builders. Teaching it keeps me sharp.
-
-## Work with me
-
-Have a process that eats hours every week? Let's map it out.
-
-- 📩 Email: digitalharis.18@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/harisali-ai](https://linkedin.com/in/harisali-ai)
-- 📸 Content: [@harisbuilds.ai](https://instagram.com/harisbuilds.ai)
-
-<p align="center"><sub>Building in public. Shipping weekly.</sub></p>
+<p align="center"><sub>harisaiml · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=harisaiml">GitSkins</a></sub></p>
